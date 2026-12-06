@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+matplotlib
+mysql-connector-python
+plotly
+streamlit-extras
+Pillow
+reportlab
+openpyxl
+

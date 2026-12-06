@@ -1,0 +1,22 @@
+student_id,name,email,phone,gender,age,city,admission_date
+1,Aarav Sharma,aarav@gmail.com,9876543210,Male,20,Delhi,2026-01-10
+2,Ananya Verma,ananya@gmail.com,9876543211,Female,19,Noida,2026-01-12
+3,Rahul Kumar,rahul@gmail.com,9876543212,Male,21,Gurgaon,2026-01-15
+4,Priya Singh,priya@gmail.com,9876543213,Female,20,Delhi,2026-01-18
+5,Aditya Gupta,aditya@gmail.com,9876543214,Male,22,Faridabad,2026-01-20
+6,Neha Yadav,neha@gmail.com,9876543215,Female,19,Delhi,2026-01-22
+7,Rohan Mehta,rohan@gmail.com,9876543216,Male,21,Noida,2026-01-25
+8,Simran Kaur,simran@gmail.com,9876543217,Female,20,Ghaziabad,2026-01-28
+9,Arjun Patel,arjun@gmail.com,9876543218,Male,22,Delhi,2026-02-01
+10,Kavya Mishra,kavya@gmail.com,9876543219,Female,19,Gurgaon,2026-02-05
+11,Vikram Singh,vikram@gmail.com,9876543220,Male,21,Delhi,2026-02-08
+12,Isha Agarwal,isha@gmail.com,9876543221,Female,20,Noida,2026-02-10
+13,Karan Malhotra,karan@gmail.com,9876543222,Male,23,Faridabad,2026-02-12
+14,Pooja Sharma,pooja@gmail.com,9876543223,Female,19,Delhi,2026-02-15
+15,Devansh Jain,devansh@gmail.com,9876543224,Male,20,Ghaziabad,2026-02-18
+16,Meera Joshi,meera@gmail.com,9876543225,Female,21,Noida,2026-02-20
+17,Sahil Khan,sahil@gmail.com,9876543226,Male,22,Delhi,2026-02-22
+18,Riya Kapoor,riya@gmail.com,9876543227,Female,20,Gurgaon,2026-02-25
+19,Manish Roy,manish@gmail.com,9876543228,Male,21,Faridabad,2026-02-27
+20,Tanya Sethi,tanya@gmail.com,9876543229,Female,19,Delhi,2026-03-01
+
