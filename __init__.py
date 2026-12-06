@@ -1,23 +1,15 @@
 
 """
-EduManage AI - Utilities Package
-
-This package contains reusable helper functions.
-
-Modules:
-1. helpers.py    - Common helper functions
-2. validators.py - Input validation functions
-3. export.py     - Data export utilities
+EduManage AI - Animation Package
 """
 
-__version__ = "1.0.0"
-__author__ = "EduManage AI Team"
+from animations.styles import load_global_css
+from animations.effects import *
+from animations.transitions import *
+from animations.loading import *
 
-# Available utility modules
 __all__ = [
-    "helpers",
-    "validators",
-    "export"
+    "load_global_css",
 ]
 
 
